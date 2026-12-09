@@ -1,0 +1,2 @@
+Extract this ZIP, open the folder in VS Code, and follow README.md.
+This is complete source code, not a hosted website. You can upload the extracted folder to GitHub.
